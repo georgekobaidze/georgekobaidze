@@ -1,5 +1,12 @@
 [
   {
+    "published_at": "2026-12-08T18:44:19.457Z",
+    "title": "C# 15 Unpacked: Popping the Hood on Extension Indexers and Finding a Static Method",
+    "url": "https://dev.to/georgekobaidze/c-15-unpacked-popping-the-hood-on-extension-indexers-and-finding-a-static-method-4i74",
+    "reactions": 29,
+    "comments": 5
+  },
+  {
     "published_at": "2026-12-05T17:33:07.113Z",
     "title": "C# 15 Unpacked: Extension Indexers, or How to Teach Old Types New Tricks",
     "url": "https://dev.to/georgekobaidze/c-15-unpacked-extension-indexers-or-how-to-teach-old-types-new-tricks-2epa",
@@ -26,12 +33,5 @@
     "url": "https://dev.to/georgekobaidze/c-15-unpacked-popping-the-hood-on-labeled-loops-and-finding-no-labels-at-all-4ci0",
     "reactions": 22,
     "comments": 2
-  },
-  {
-    "published_at": "2026-11-24T19:01:44.497Z",
-    "title": "C# 15 Unpacked: The Retro New Feature Nobody Expected in 2026",
-    "url": "https://dev.to/georgekobaidze/c-15-unpacked-the-retro-new-feature-nobody-expected-in-2026-38a",
-    "reactions": 30,
-    "comments": 5
   }
 ]
